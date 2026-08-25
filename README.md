@@ -48,7 +48,7 @@ ROC-AUC for IF/EIF/ensemble sits around 0.94, but under 0.17% prevalence **PR-AU
 - **EIF consistently beats IF** (0.0534 vs 0.0498) and gains slightly from ensembling. The hypothesis held.
 - **But density/tail detectors beat both by a wide margin** on these PCA-style features (HBOS at 0.139 is ~2.6× EIF). Much of the fraud signal in `V1-V28` lives in univariate tails, which is exactly what HBOS and COPOD are built to exploit. We report this rather than burying it.
 - At a realistic **FPR = 0.5%**, all detectors produce workable alert volumes with non-trivial recall. EIF stays operationally competitive and gives **stronger early precision (Precision@K)**, the region that matters most for analyst triage.
-- STAR-CAST rules showed high decision fidelity and stability in local neighborhoods, with validated precision on nearby held-out points.
+- STAR-CAST rules showed high decision fidelity and stability in local neighborhoods, with high local agreement on nearby held-out points.
 
 **Takeaway:** the practical recommendation is a hybrid: fast density triage for ranking, EIF + STAR-CAST for the reviewed tier where an auditable reason is required.
 
@@ -99,9 +99,6 @@ Course research project, Kennesaw State University, Department of Computer Scien
 
 Team: **Drew Patrick**, Ram Sai Sivakoti, Rohit Malik, Vardhineedi Surya Kamal, Venkata Sasidhar Reddy Palagundla.
 
-<!-- REPLACE THIS with your actual contribution before publishing. Example:
-     My contribution: designed the time-aware evaluation protocol and block-bootstrap CI
-     framework, implemented the EIF ensemble, and built the STAR-CAST rule extraction. -->
 
 ## References
 
